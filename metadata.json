@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase – Student Attendance Management System",
+  "description": "A digital student attendance management system for tracking daily attendance, managing student rosters, and reviewing attendance reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
